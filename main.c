@@ -1,4 +1,4 @@
-CREATE FILE
+
 #include <stdio.h>
 
 int main() {
