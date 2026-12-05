@@ -25,3 +25,18 @@ prompt-engineering-handbook/
 ├── main.c
 
 ├── README.md
+
+---
+
+## 💻 How to Run This Project
+
+### Option 1: Online Compiler (Mobile)
+1. Copy `main.c` code
+2. Go to programiz.com/c-programming/online-compiler
+3. Paste and Tap Run
+### Option 2: On Computer
+```bash
+gcc main.c -o handbook
+./handbook```
+### Option 3: On Mobile App
+Install *Cxxdroid* from Play Store > Open `main.c` > Tap Run
