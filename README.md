@@ -21,5 +21,7 @@ Example:
 ## 📁 Project Structure
 
 prompt-engineering-handbook/
+
 ├── main.c
+
 ├── README.md
