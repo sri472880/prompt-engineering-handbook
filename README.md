@@ -40,3 +40,12 @@ gcc main.c -o handbook
 ./handbook```
 ### Option 3: On Mobile App
 Install *Cxxdroid* from Play Store > Open `main.c` > Tap Run
+
+---
+
+## 📚 What You Will Learn
+
+1. How to write clear prompts
+2. How to get better answers from AI
+3. How to use AI for coding, study & projects
+4. How prompt engineering works in C language
