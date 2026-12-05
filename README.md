@@ -1,2 +1,25 @@
-# prompt-engineering-handbook
-A practical handbook to learn, test, and master prompt engineering for LLMs
+# 📚 Prompt Engineering Handbook - in C Language
+
+A practical handbook to learn, test, and master prompt engineering for LLMs like ChatGPT, Muse, Gemini, and Meta AI - implemented in **C Language**.
+
+### 👤 Author
+**sri4728880**
+
+---
+
+## 🚀 What is Prompt Engineering?
+
+Prompt Engineering is the skill of writing clear, specific instructions to get the best output from AI tools.
+
+Example:
+> Bad Prompt: "Write about walk"
+> 
+> Good Prompt: "Write a 150-word blog intro on 'Benefits of Morning Walk'. Start with a hook, simple English, friendly tone."
+
+---
+
+## 📁 Project Structure
+
+prompt-engineering-handbook/
+├── main.c
+├── README.md
