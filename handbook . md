@@ -1,0 +1,12 @@
+# Prompt Engineering Handbook
+A complete guide to writing better prompts for AI.
+
+## What is inside
+- Basics of Prompting
+- Zero-shot, Few-shot, Chain-of-Thought
+- Role Prompting
+- Examples in C / Python
+- Best Practices
+
+## How to Run Code
+Open main.c in OnlineGDB / OneCompiler and press Run.
